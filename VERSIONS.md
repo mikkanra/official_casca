@@ -6,6 +6,7 @@ Every official release steps up by `+0.1` starting at `v1.0`. Each release folde
 
 | Official Version | Git Tag | Folder | Source / Lineage | SHA-256 Verified Files | Notes |
 | --- | --- | --- | --- | :---: | --- |
+| **`v1.1`** *(current)* | `v1.1` | `v1.1/` | Built on `v1.0` | 18 | Adds 0-to-2 distinct jargon-word Stage-2 auto-route exception, built-in 300-word sectioning for zero/low-jargon texts, and universal solo-breakout vs. coordinating-agents multiplicity split (`84.5%` 5-class on Adaption N=110, `8/8` solo breakout recall, `0.66%` wild non-rogue FPR on N=1,520). |
 | **`v1.0`** | `v1.0` | `v1.0/` | Frozen Casca `v7.2` (`A4-v7.2-casca-test-final-dec2026`, `casca_test_final` @ `bd456d4`) | 18 | Clean starting baseline: Layer 0 + Safety Guards + Stage 1 + Zero-Jargon Auto-Route to Universal Stage 2 (4+ of 20 warrants) + optional qualify-only Tier-2 judge + 5-class output labels. |
 
 ## Historical Archive

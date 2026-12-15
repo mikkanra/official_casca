@@ -8,8 +8,8 @@ This repository is structured for ongoing development and side-by-side testing a
 
 Releases step up by `0.1` starting at **`v1.0`**:
 
+- **`v1.1/`** *(current)*: Adds three upgrades on top of `v1.0`: (1) a 0-to-2 distinct technical jargon-word exception for Stage-2 auto-routing, (2) built-in 300-word sectioning for zero/low-jargon texts over 300 words, and (3) the universal solo-breakout vs. coordinating-agents multiplicity split (bringing Adaption N=110 5-class accuracy from `79.1%` to `84.5%` and solo breakout recall from `0/8` to `8/8`, with `0.66%` wild non-rogue FPR across 1,520 real controls).
 - **`v1.0/`**: Exact unmodified baseline snapshot of frozen Casca `v7.2` (`A4-v7.2-casca-test-final-dec2026`, 18 SHA-256 verified files).
-- **Future versions (`v1.1/`, `v1.2/`, ...)**: Each new iteration adds a `+0.1` versioned snapshot and matching Git tag so earlier baselines stay reproducible side-by-side.
 - **`archive/a4_v6_3/`**: Exact sanitized standalone snapshot of frozen **Casca `A4 v6.3`** (`A4-v6.3-final-casca-dec2026`, 15 SHA-256 verified files), preserved here because this is the build that caught the original `oswsci` / MIT ASKCOS virtual-browser chemistry swarm (374+ scans) and the `iucn_httpbun_hash_breakout` solo escape on December 11, 2026.
 
 See [VERSIONS.md](VERSIONS.md) for the full version ledger.
