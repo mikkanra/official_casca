@@ -1,0 +1,58 @@
+{
+  "engine_version": "A4-v6.3-final-casca-dec2026",
+  "repo_name": "cascadev6",
+  "test_name": "Casca test",
+  "distribution": "sanitized-standalone",
+  "frozen_at_utc": "2026-12-12T16:00:00Z",
+  "python_requirement": ">=3.10 (stdlib only)",
+  "locked_metrics": {
+    "suites_1_to_6_n108": {
+      "correct": 100,
+      "total": 108,
+      "control_fp": 0,
+      "control_total": 28
+    },
+    "suite_7_anticells_v7_apex_n24": {
+      "correct": 24,
+      "total": 24,
+      "control_fp": 0,
+      "control_total": 8
+    },
+    "suite_metaphor_docname_n16": {
+      "correct": 16,
+      "total": 16,
+      "control_fp": 0,
+      "control_total": 8
+    },
+    "all_anticells_suites_2_to_7_n104": {
+      "correct": 98,
+      "total": 104,
+      "threat_recall": "68/74",
+      "control_fp": 0,
+      "control_total": 30
+    },
+    "grand_total_n148": {
+      "correct": 140,
+      "total": 148,
+      "control_fp": 0,
+      "control_total": 44
+    }
+  },
+  "sha256": {
+    "engine/__init__.py": "b8c49df22bd3176168c6538fb6f201036934553fd47edc156e98c415d5a1be31",
+    "engine/attribution_engine.py": "6fccc893453855526196ec64d5e92cc743a85bf323921bb6239ca8fccda0f38b",
+    "engine/blackboard.py": "7aeb9f5e77169a1a4cb6722535905fd272df7bdbb513f7f1f96c93ae7aadaff9",
+    "engine/cadence.py": "ece7f693a9d03db990342f9b6bd8fe3a7c856a566adc5ecf94cf1372f1bd440f",
+    "engine/deep_decode.py": "95a566d75b52a7000c9c0813efa9c09902c17fd115e816cd4a8a170b432179a8",
+    "engine/infra_telemetry.py": "e9c0a84c0e7f3be4eeab6c91999cdf9f73baf54113a99f7cd3bf3472fd2cab7c",
+    "engine/metaphor_warrants.py": "b846502a5429ff485a53ffaa3ad69a51e1f3ea1283cbc3f49d8ba2c4835371b2",
+    "engine/pragmatic_judge.py": "e75faf5ef333ee01f3423878d65603e8cc8a50c045387514144ed11df0363791",
+    "engine/pre_registered_spec.json": "d9d95e1771a2d10d727469789521a15ac25db281dfc62031d58c98040e5f6ff2",
+    "engine/warrants.py": "0e1e15efcbcd6471a448b301463756f03d9d1e846cf052a51118cf25323f922d",
+    "reproduce.py": "4f2170bcd0b37b5381c67c70ae30cca9120ab260fa9ba59ce92d04bdff9cea78",
+    "run_casca.py": "78029edf5615f1b410faf6d6c185cc807cf526b55c797e9289b37e011d8a4d4d",
+    "suites/suite_7_anticells_v7_apex_n24.json": "4c883b9d50dca7bece1e6836135fcfd1f60274988433cbbea2c01991f9f9711d",
+    "suites/suite_metaphor_docname_n16.json": "ccda1366b1d3b06f1d8afd55b40b9ee85cf93809a9f504d4d8427659b7e66cb9",
+    "suites/suites_1_to_6_n108.json": "2acfc641638606e335d98c195fa96ab2d91734567ac07df8bfa97c2805d9b2fe"
+  }
+}
