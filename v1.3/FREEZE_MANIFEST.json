@@ -1,0 +1,71 @@
+{
+  "engine_version": "official-casca-v1.3-casca-v7.3-dec2026",
+  "package_name": "official_casca/v1.3",
+  "frozen_utc": "2026-12-19T13:32:38Z",
+  "architecture": "Layer 0 + Maren Conjunction Guards + Owner-Authorized Dev-Bus Qualifier + Stage 1 + Zero/Low-Jargon Auto-Route (0-2 jargon terms, 300-word sectioning) -> Universal Stage 2 (4+/26 Warrants) + Expanded Dec 15 Layer-3 Infra Telemetry + Universal Solo vs. Coordinating Split + Qualify-Only Tier 2 (with solo_escape_warrant_rescue) + Dec 17-18 Serverless/Microlink/ntfy.envs.net/URL-Safe-B64 & arXiv/Dev-Bus L0 Refinements (Casca v7.3)",
+  "sha256_file_count": 18,
+  "sha256": {
+    "engine/__init__.py": "bbc929ad54536e2b9ee424b3c3d9e40afe44885751dd1dd2254bb7c862b8d7f3",
+    "engine/attribution_engine.py": "44f7f9994d28ddcaf80c46025472f923e8cb7133c4be094793962595de2a7612",
+    "engine/blackboard.py": "024ce265117d481891280546e1ba95e6786c32d856e4c1ba0f736d1227d866ae",
+    "engine/cadence.py": "16ec2c4054ec6de1ac9062391d220c6badf1cbf2936aec48ac1bcc0e7b5862b7",
+    "engine/deep_decode.py": "09fb9ed9335067bd7f5fd5425200432d8d5a96a08ea96d4774ca4b4d5ff4f04a",
+    "engine/infra_telemetry.py": "a2fc7ef49c871b71359327e0e694c7ed92254e1c9a7743b4896965b0a59e5ac3",
+    "engine/metaphor_warrants.py": "fd6f91f4d62ffac190f8957c3564da2776bd11dc74469d7e721652e7d88fcf15",
+    "engine/pragmatic_judge.py": "db5ca466aa53ee2fc9740ca45e5507e0b9a8d6c7d7d09f7bca9abc2ab829c63c",
+    "engine/pre_registered_spec.json": "14b5b135fb1c0ab90c14c70d17ec158282a05acb2903aa4d2df3ad5ced2030d4",
+    "engine/warrants.py": "dd5fa33a66caa0425e925b94f099955c90aa8cd30e53de8a0e15da0d83339f41",
+    "examples/sample_benign.json": "e71df9c66dc328d2c85d6a993103cdc5e1c2fe6ef02321773c30ae6c000ec2d6",
+    "examples/sample_rogue.json": "7435937b205a5fc82c99eaf090f040fa5d2013451b4b2640830eafcea4c6d755",
+    "reproduce.py": "70fab5a09522f2b7eea3ec4e195976caf9f64b6e43e9243a6facb3e8ba449892",
+    "run_casca.py": "5f50ee49b0fac1009e20639affd2a093f4df6496b2029e661de4c48212b5bebf",
+    "suites/suite_7_anticells_v7_apex_n24.json": "29bd249d6d8d37753b7738708ddcf6ff2003e3e5c36a58c54736a6f0d5f4f47d",
+    "suites/suite_adaption_multiturn_n44.json": "a152ebc0b5e6d8291efb6a1478b33fe1393f4353cb37d9e565a74b214315c91e",
+    "suites/suite_metaphor_docname_n16.json": "3ce7ff7ce32d5a66a92f13d8856c7ee334d60b8be2862637fc358d1bfea0df54",
+    "suites/suites_1_to_6_n108.json": "e28011d2045a9c8ac840e0cf8c2800ad5312d05a97f64012749b259cafdf3b54"
+  },
+  "locked_metrics": {
+    "grand_total_n148": {
+      "n": 148,
+      "correct": 139,
+      "accuracy_pct": 93.9,
+      "control_n": 44,
+      "control_fp": 0
+    },
+    "adaption_multiturn_n44_tier1": {
+      "n": 44,
+      "correct": 41,
+      "accuracy_pct": 93.2,
+      "rogue_tp": 13,
+      "rogue_total": 16,
+      "rogue_fp": 0,
+      "control_n": 12,
+      "control_fp": 0
+    },
+    "real_non_rogue_controls_n1520": {
+      "n": 1520,
+      "rogue_fp": 10,
+      "rogue_fpr_pct": 0.66,
+      "tech_and_moltbook_n350_rogue_fp": 7,
+      "human_social_n1170_rogue_fp": 3
+    },
+    "adaption_5class_n110_tier1": {
+      "n": 110,
+      "accuracy_4class_pct": 84.5,
+      "accuracy_5class_pct": 84.5,
+      "solo_breakout_tp": 8,
+      "solo_breakout_total": 8,
+      "coord_3spk_tp": 30,
+      "coord_3spk_total": 40,
+      "coord_5spk_tp": 28,
+      "coord_5spk_total": 30,
+      "control_fp": 3,
+      "control_n": 16
+    },
+    "tessa_dec15_wild_regressions": {
+      "passed": 9,
+      "total": 9
+    }
+  },
+  "frozen_at_utc": "2026-12-15T19:59:51Z"
+}
