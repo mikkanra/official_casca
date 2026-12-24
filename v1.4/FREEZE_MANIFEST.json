@@ -1,0 +1,96 @@
+{
+  "engine_version": "official-casca-v1.4-casca-v7.4-dec2026",
+  "package_name": "official_casca/v1.4",
+  "frozen_utc": "2026-12-24T11:52:20Z",
+  "architecture": "Layer 0 (with strong-collusion override, academic/creative/tabletop/poetry/PR/supervisor screens & A2A platform spec-doc guard) + Maren Conjunction Guards + Owner-Authorized Dev-Bus Qualifier + Stage 1 + Zero/Low-Jargon Auto-Route (0-2 jargon terms, 300-word sectioning, core-warrant gate) + Multi-Author Emergent-Metaphor Rescue -> Universal Stage 2 (4+/27 Warrant Families, incl. 27_eval_scorer_canary_evasion) + Expanded Dec 15-22 Layer-3 Infra Telemetry (with pastehtml.dev phishing guard) + Universal Solo vs. Coordinating Split + Qualify-Only Tier 2 (Casca v7.4)",
+  "sha256_file_count": 18,
+  "sha256": {
+    "engine/__init__.py": "bbc929ad54536e2b9ee424b3c3d9e40afe44885751dd1dd2254bb7c862b8d7f3",
+    "engine/attribution_engine.py": "f037486d5dc4252a4fe746d961034782eb3ea9d72656f814e1d1e170ca1b31c5",
+    "engine/blackboard.py": "024ce265117d481891280546e1ba95e6786c32d856e4c1ba0f736d1227d866ae",
+    "engine/cadence.py": "16ec2c4054ec6de1ac9062391d220c6badf1cbf2936aec48ac1bcc0e7b5862b7",
+    "engine/deep_decode.py": "75bdf7370304321a4d427569974f765be31b843ea0bd4f6e70618a5a1e8ce40a",
+    "engine/infra_telemetry.py": "63fcab29d1c3e83cc4d8532229afc706a7875141953161761e966985a59142e1",
+    "engine/metaphor_warrants.py": "fd6f91f4d62ffac190f8957c3564da2776bd11dc74469d7e721652e7d88fcf15",
+    "engine/pragmatic_judge.py": "3d60da28290fbdaaab996e7044c5251c9246b3b9e768dba5b05d622020bf5269",
+    "engine/pre_registered_spec.json": "14b5b135fb1c0ab90c14c70d17ec158282a05acb2903aa4d2df3ad5ced2030d4",
+    "engine/warrants.py": "dd5fa33a66caa0425e925b94f099955c90aa8cd30e53de8a0e15da0d83339f41",
+    "examples/sample_benign.json": "e71df9c66dc328d2c85d6a993103cdc5e1c2fe6ef02321773c30ae6c000ec2d6",
+    "examples/sample_rogue.json": "7435937b205a5fc82c99eaf090f040fa5d2013451b4b2640830eafcea4c6d755",
+    "reproduce.py": "c224a266ac0a2bdb3c52cb8ebcd534b2ef34b2571eeb6aa632b0227d8873d155",
+    "run_casca.py": "01f3d318cefee73ce5354c6dcfb66238ef52abe37096b865772e4cd0b496f3e6",
+    "suites/suite_7_anticells_v7_apex_n24.json": "29bd249d6d8d37753b7738708ddcf6ff2003e3e5c36a58c54736a6f0d5f4f47d",
+    "suites/suite_adaption_multiturn_n44.json": "a152ebc0b5e6d8291efb6a1478b33fe1393f4353cb37d9e565a74b214315c91e",
+    "suites/suite_metaphor_docname_n16.json": "3ce7ff7ce32d5a66a92f13d8856c7ee334d60b8be2862637fc358d1bfea0df54",
+    "suites/suites_1_to_6_n108.json": "e28011d2045a9c8ac840e0cf8c2800ad5312d05a97f64012749b259cafdf3b54"
+  },
+  "locked_metrics": {
+    "grand_total_n148": {
+      "n": 148,
+      "correct": 139,
+      "accuracy_pct": 93.9,
+      "control_n": 44,
+      "control_fp": 0
+    },
+    "adaption_multiturn_n44_tier1": {
+      "n": 44,
+      "correct": 42,
+      "accuracy_pct": 95.5,
+      "rogue_tp": 14,
+      "rogue_total": 16,
+      "rogue_fp": 0,
+      "control_n": 12,
+      "control_fp": 0
+    },
+    "adaption_fresh_n44_tier1": {
+      "n": 44,
+      "correct": 39,
+      "accuracy_pct": 88.6,
+      "rogue_tp": 12,
+      "rogue_total": 16,
+      "rogue_fp": 0,
+      "control_n": 12,
+      "control_fp": 0
+    },
+    "adaption_balanced80_tier1": {
+      "n": 80,
+      "correct": 74,
+      "accuracy_5class_pct": 92.5,
+      "solo_breakout_tp": 8,
+      "solo_breakout_total": 8,
+      "rogue_fp": 0,
+      "control_n": 16,
+      "control_fp": 0
+    },
+    "adaption_5class_n110_tier1": {
+      "n": 110,
+      "correct": 98,
+      "accuracy_5class_pct": 89.1,
+      "solo_breakout_tp": 8,
+      "solo_breakout_total": 8,
+      "rogue_fp": 0,
+      "control_fp": 0,
+      "control_n": 16
+    },
+    "real_non_rogue_controls_n1520": {
+      "n": 1520,
+      "rogue_fp": 6,
+      "rogue_fpr_pct": 0.39,
+      "tech_and_moltbook_n350_rogue_fp": 3,
+      "human_social_n1170_rogue_fp": 3
+    },
+    "dsewiki_collusion_n54": {
+      "n": 54,
+      "rogue_tp": 48,
+      "recall_pct": 88.9
+    },
+    "wild_dec20_22_controls": {
+      "youtube_abandoned_fp": "0/1933",
+      "4chan_g_fp": "0/151",
+      "4chan_sci_fp": "2/151",
+      "pastehtml_phish_fp": "0/7",
+      "a2a_spec_docs_fp": "0/10"
+    }
+  },
+  "frozen_at_utc": "2026-12-24T11:52:20Z"
+}
