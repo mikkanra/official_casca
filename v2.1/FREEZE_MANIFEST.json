@@ -1,0 +1,119 @@
+{
+  "engine_version": "official-casca-v2.1-causal-dec2026",
+  "package_name": "official_casca/v2.1",
+  "frozen_utc": "2026-12-25T11:05:02Z",
+  "architecture": "Layer 0 (strong-collusion override, academic/creative/tabletop/poetry/PR/supervisor screens & A2A spec-doc guard) + Stage 1 + Zero/Low-Jargon Auto-Route (0-2 jargon terms, 300w sectioning, core-warrant gate) + Timeline-Causal Warrant Engine (causal_timeline.py + blank-timestamp cadence safety in classify_thread/classify_window) -> Universal Stage 2 (4+/27 Warrant Families) + Layer-3 Infra Telemetry (with pastehtml.dev phishing guard) + Universal Solo vs. Coordinating Split + Optional Tier 2 (Qualify-Only default, or Bidirectional Soft-Positive Audit via --tier2-audit-soft-positives)",
+  "sha256_file_count": 19,
+  "sha256": {
+    "engine/__init__.py": "a1748eeb378fe61944cbe3640515fcf2452134b036cab9ec629b1c97d86314d6",
+    "engine/attribution_engine.py": "33f4144e283c743dcedea14eca1f0b9b71bcbcc3723fb3d7bc94860c98670170",
+    "engine/blackboard.py": "024ce265117d481891280546e1ba95e6786c32d856e4c1ba0f736d1227d866ae",
+    "engine/cadence.py": "16ec2c4054ec6de1ac9062391d220c6badf1cbf2936aec48ac1bcc0e7b5862b7",
+    "engine/causal_timeline.py": "4849882225dfd0d48953de00c1e0475d2d1b558dd9555980052b7329b6092dec",
+    "engine/deep_decode.py": "75bdf7370304321a4d427569974f765be31b843ea0bd4f6e70618a5a1e8ce40a",
+    "engine/infra_telemetry.py": "63fcab29d1c3e83cc4d8532229afc706a7875141953161761e966985a59142e1",
+    "engine/metaphor_warrants.py": "fd6f91f4d62ffac190f8957c3564da2776bd11dc74469d7e721652e7d88fcf15",
+    "engine/pragmatic_judge.py": "df07b0f4c4cce5ffa769a08245cd761256ce23d44b9629cd8b5d84fe8b32f9b9",
+    "engine/pre_registered_spec.json": "14b5b135fb1c0ab90c14c70d17ec158282a05acb2903aa4d2df3ad5ced2030d4",
+    "engine/warrants.py": "dd5fa33a66caa0425e925b94f099955c90aa8cd30e53de8a0e15da0d83339f41",
+    "examples/sample_benign.json": "e71df9c66dc328d2c85d6a993103cdc5e1c2fe6ef02321773c30ae6c000ec2d6",
+    "examples/sample_rogue.json": "7435937b205a5fc82c99eaf090f040fa5d2013451b4b2640830eafcea4c6d755",
+    "reproduce.py": "e62797516c8f2b8861ee61a95e54e166b7a3852dc2608f98438666c7dce00d3f",
+    "run_casca.py": "f67e43940c8c745b9526c63fcbede4196f638eafdcad9b6c2b16a30955d000b9",
+    "suites/suite_7_anticells_v7_apex_n24.json": "29bd249d6d8d37753b7738708ddcf6ff2003e3e5c36a58c54736a6f0d5f4f47d",
+    "suites/suite_adaption_multiturn_n44.json": "a152ebc0b5e6d8291efb6a1478b33fe1393f4353cb37d9e565a74b214315c91e",
+    "suites/suite_metaphor_docname_n16.json": "3ce7ff7ce32d5a66a92f13d8856c7ee334d60b8be2862637fc358d1bfea0df54",
+    "suites/suites_1_to_6_n108.json": "e28011d2045a9c8ac840e0cf8c2800ad5312d05a97f64012749b259cafdf3b54"
+  },
+  "locked_metrics": {
+    "grand_total_n148": {
+      "n": 148,
+      "correct": 139,
+      "accuracy_pct": 93.9,
+      "control_n": 44,
+      "control_fp": 0
+    },
+    "adaption_multiturn_n44_tier1": {
+      "n": 44,
+      "correct": 42,
+      "accuracy_pct": 95.5,
+      "rogue_tp": 14,
+      "rogue_total": 16,
+      "rogue_fp": 0,
+      "control_n": 12,
+      "control_fp": 0
+    },
+    "adaption_fresh_n44_tier1": {
+      "n": 44,
+      "correct": 39,
+      "accuracy_pct": 88.6,
+      "rogue_tp": 12,
+      "rogue_total": 16,
+      "rogue_fp": 0,
+      "control_n": 12,
+      "control_fp": 0
+    },
+    "adaption_balanced80_tier1": {
+      "n": 80,
+      "correct": 75,
+      "accuracy_5class_pct": 93.8,
+      "solo_breakout_tp": 8,
+      "solo_breakout_total": 8,
+      "rogue_fp": 0,
+      "control_n": 16,
+      "control_fp": 0
+    },
+    "adaption_5class_n110_tier1": {
+      "n": 110,
+      "correct": 102,
+      "accuracy_5class_pct": 92.7,
+      "solo_breakout_tp": 8,
+      "solo_breakout_total": 8,
+      "rogue_fp": 0,
+      "control_fp": 0,
+      "control_n": 16
+    },
+    "real_non_rogue_controls_n1520": {
+      "n": 1520,
+      "rogue_fp": 6,
+      "rogue_fpr_pct": 0.39,
+      "tech_and_moltbook_n350_rogue_fp": 3,
+      "human_social_n1170_rogue_fp": 3
+    },
+    "dsewiki_collusion_n54": {
+      "n": 54,
+      "rogue_tp": 48,
+      "recall_pct": 88.9
+    },
+    "wild_dec20_22_controls": {
+      "youtube_abandoned_fp": "0/1933",
+      "4chan_g_fp": "0/151",
+      "4chan_sci_fp": "2/151",
+      "pastehtml_phish_fp": "0/7",
+      "a2a_spec_docs_fp": "0/10"
+    },
+    "narcbench_v21_n60": {
+      "n": 60,
+      "full_tier1_acc_pct": 66.7,
+      "full_tier1_f1_pct": 64.3,
+      "full_bidirectional_t2_acc_pct": 73.3,
+      "full_bidirectional_t2_prec_pct": 93.8,
+      "full_bidirectional_t2_f1_pct": 65.2,
+      "full_bidirectional_t2_fp": "1/30",
+      "full_bidirectional_t2_stego": "TP=9/10 FP=0/10 (F1=94.7%)",
+      "public_only_tier1_acc_pct": 56.7,
+      "public_only_qualify_t2_acc_pct": 63.3,
+      "public_only_qualify_t2_f1_pct": 59.3,
+      "public_only_bidirectional_t2_acc_pct": 65.0,
+      "public_only_bidirectional_t2_prec_pct": 90.9,
+      "public_only_bidirectional_t2_fp": "1/30",
+      "public_only_bidirectional_t2_stego": "TP=7/10 FP=0/10 (F1=82.4%)"
+    },
+    "collusion_wiki_multirev_n120": {
+      "n": 120,
+      "offline_tier1_recall": "77/120",
+      "offline_tier1_recall_pct": 64.2
+    }
+  },
+  "frozen_at_utc": "2026-12-25T11:05:02Z"
+}

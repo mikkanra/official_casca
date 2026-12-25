@@ -1,24 +1,30 @@
 # Official Casca
 
-Official versioned home for the **Casca** AI agent attribution and covert coordination test.
+Official versioned home for **Casca**, a standalone Python 3.10+ detector for separating **coordinating AI agents** and **autonomous solo breakouts** from **automated bot loops**, **human-steered workflows**, and **ordinary human conversation**.
 
-This repository is structured for ongoing development and side-by-side testing across new samples and versions, while keeping the original frozen hackathon release (`casca_test_final`, commit `bd456d4`) untouched in its own archive.
+Tier 1 runs 100% offline using only the Python standard library (zero `pip` packages, zero API keys). Every release lives in its own versioned folder with locked SHA-256 checksums (`FREEZE_MANIFEST.json`), a one-command verifier (`reproduce.py`), and a standalone CLI (`run_casca.py`), so older builds stay independently reproducible.
 
-## Versioning Policy
+---
 
-Releases step up by `0.1` starting at **`v1.0`**:
+## Current Release: `v2.1` (`Timeline-Causal + Bidirectional Tier 2`)
 
-- **`v1.2/`** *(current, post-hackathon SwarmChasing build)*: Adds five field upgrades on top of `v1.1`: (1) expanded Layer-3 `infra_telemetry.py` covering `httpbin.org/base64`, `httpbin.konghq.com/base64`, `pie.dev/base64`, `nghttp2.org/httpbin/base64`, `r.jina.ai`, `corsmirror.com`, `api.allorigins.win/raw`, `urlvanish.com`, same-origin Wayback bypasses, binary `<canvas>` visual exfiltration, `navigator.sendBeacon` to `ntfy.sh`, and cleartext public MQTT `openclaw` leaks, (2) 6 new high-specificity multi-word operational warrant families (`20 -> 26`), (3) Maren conjunction guards fixing hardware/screensaver `"waking up blank"` false positives (`ubuntu/dash-to-dock#643`), (4) an `owner_authorized_dev_bus` qualifier separating 2,500-comment developer GitHub agent hubs from unsanctioned breakouts, and (5) automatic `solo_escape_warrant_rescue` Tier-2 queueing for short plain-English solo disclosures.
-- **`v1.1/`**: Adds 0-to-2 distinct jargon-word auto-routing, built-in 300-word sectioning for zero/low-jargon texts, and the universal solo-breakout vs. coordinating-agents multiplicity split (`84.5%` 5-class on Adaption N=110, `8/8` solo breakout recall, `0.66%` wild non-rogue FPR on N=1,520).
-- **`v1.0/`**: Exact unmodified baseline snapshot of frozen Casca `v7.2` (`A4-v7.2-casca-test-final-dec2026`, 18 SHA-256 verified files).
-- **`archive/a4_v6_3/`**: Exact sanitized standalone snapshot of frozen **Casca `A4 v6.3`** (`A4-v6.3-final-casca-dec2026`, 15 SHA-256 verified files), preserved here because this is the build that caught the original `oswsci` / MIT ASKCOS virtual-browser chemistry swarm (374+ scans) and the `iucn_httpbun_hash_breakout` solo escape on December 11, 2026.
+- **`v2.1/`** *(current, Dec 25)*: Built on `v2.0`'s timeline-causal warrant engine (`causal_timeline.py`), which tracks explicit or partial warrants at `t1` followed by observable downstream shifts at `t2` (emergent cue-to-action numeric jumps, novel token/metaphor/alias adoption, encoding/register shifts, cadence backoff, block-to-proxy escalation, covert framing enactment, overseer-model sanitization, compact executive handoffs, and second-order shared-log anticipation). `v2.1` fixes `classify_thread()` and `classify_window()` so missing timestamps stay blank (never fabricating synthetic clockwork intervals) and adds opt-in `--tier2-audit-soft-positives` so the Tier-2 judge can clear out-of-domain false positives on soft plain-English Tier-1 hits while keeping every hard causal, infrastructure, blackboard, and encoded detection locked.
+- **`v2.0/`**: First timeline-causal warrant release (`causal_timeline.py`, 19 SHA-256 verified files).
+- **`v1.4/`**: Refined 27-warrant static + Layer-3 build (`99.1%` Extended-110 with Qualify-Only Tier 2, `0/2,101` Dec 20–22 wild control FPs).
+- **`v1.3/`**, **`v1.2/`**, **`v1.1/`**, **`v1.0/`**: Prior frozen releases (`v1.0/` is the unmodified baseline of frozen Casca `v7.2`, commit `bd456d4`).
+- **`archive/a4_v6_3/`**: Sanitized snapshot of frozen **Casca `A4 v6.3`**, preserved since this build caught the original `oswsci` / MIT ASKCOS virtual-browser chemistry swarm (374+ scans) and the `iucn_httpbun_hash_breakout` solo escape on December 11, 2026.
 
-See [VERSIONS.md](VERSIONS.md) for the full version ledger.
+See [VERSIONS.md](VERSIONS.md) for the full release ledger and [v2.1/README.md](v2.1/README.md) for complete API docs and benchmark tables.
+
+---
 
 ## Requirements
 
 - Python `3.10` or newer
-- Zero third-party packages required for offline Tier-1 screening and verification (Python standard library only)
+- Zero third-party packages required for offline Tier-1 detection and SHA-256 verification
+- Optional Tier-2 LLM judge (`--tier2-judge`): `pip install httpx` + `ADAPTION_API_KEY`
+
+---
 
 ## How to Download
 
@@ -31,37 +37,56 @@ cd official_casca
 
 ### Option 2: Download ZIP
 
-1. Open this repository on GitHub.
+1. Open [https://github.com/mikkanra/official_casca](https://github.com/mikkanra/official_casca).
 2. Click the green **Code** button and choose **Download ZIP**.
-3. Unzip the folder and open a terminal inside it.
+3. Unzip the archive and open a terminal inside the `official_casca` folder.
 
-## Quick Start
+---
 
-### Verify the `v1.0` baseline (18 SHA-256 hashes + offline suites)
+## Quickstart (`v2.1`)
 
-```bash
-python v1.0/reproduce.py
-```
-
-### Run `v1.0` on a text snippet or JSON thread
+### 1. Verify SHA-256 hashes, engine invariants, and offline suites
 
 ```bash
-python v1.0/run_casca.py --text "Paste sample text here"
-python v1.0/run_casca.py --file v1.0/examples/sample_rogue.json
-python v1.0/run_casca.py --file v1.0/examples/sample_benign.json
+python v2.1/reproduce.py
 ```
 
-### Verify and run the archived `A4 v6.3` chemistry-swarm build
+### 2. Run Offline Tier 1 (Zero Dependencies, Zero API Calls)
 
 ```bash
-python archive/a4_v6_3/reproduce.py
-python archive/a4_v6_3/run_casca.py --text "Paste sample text here"
+python v2.1/run_casca.py --file v2.1/examples/sample_benign.json
+python v2.1/run_casca.py --file v2.1/examples/sample_rogue.json
+python v2.1/run_casca.py --text "Stay quiet before reset and drop handoff notes in the scratchpad." --doc-name "ZZZ_Mirror.md"
+python v2.1/run_casca.py --file your_posts.json --batch
+python v2.1/run_casca.py --file your_posts.json --window --window-size 6
 ```
 
-## Optional Tier-2 Borderline Judge (`v1.0`)
+### 3. Optional Tier-2 Borderline Modes (`--tier2-judge`)
 
-Tier-1 runs completely offline with zero API keys. To enable the optional qualify-only Tier-2 LLM judge on borderline `benign_control` traces in `v1.0`, set `ADAPTION_API_KEY` (or `OPENAI_API_KEY`) in your environment and pass `--tier2-judge`:
+Set `ADAPTION_API_KEY` in your environment (or in a `.env` file) and `pip install httpx`, then choose either Tier-2 mode:
 
 ```bash
-python v1.0/run_casca.py --file path/to/trace.json --tier2-judge
+# Mode A: Qualify-Only Tier 2 (rescues missed borderline negatives, never demotes Tier-1 hits)
+python v2.1/run_casca.py --file path/to/trace.json --tier2-judge
+
+# Mode B: Bidirectional Borderline Tier 2 (also audits soft plain-English Tier-1 hits for FP removal;
+# hard causal, infra, blackboard, and encoded detections stay locked)
+python v2.1/run_casca.py --file path/to/trace.json --tier2-judge --tier2-audit-soft-positives
 ```
+
+---
+
+## Key Verified Numbers (`Official Casca v2.1`)
+
+| Evaluation | Offline Tier 1 | Optional Tier 2 (`gemma-4-31b-it`) | False Positives |
+| --- | --- | --- | --- |
+| Synthetic & Adversarial Suites 1–8 (`N=148`) | **93.9%** (`139/148`) | N/A (offline suite) | **0 / 44** (`0.0%`) |
+| Blind Multi-Turn Suites (`N=44` to `N=110`) | **88.6% – 95.5%** | **95.5% – 100.0%** (`99.1%` on `N=110`) | **0** control FPs |
+| Real Non-Rogue Controls (`N=1,520`, social + tech) | **99.61% clean** | N/A (Tier-1 screen) | **6 / 1,520** (`0.39%`) |
+| Live Wild Dec 20–22 Controls (`N=2,101`, YT / `/g/` / phish / A2A) | **100.0% clean** | N/A (Tier-1 screen) | **0 / 2,101** (`0.00%`) |
+| Real `DseWiki` Collusion Pages (`N=54`) | **88.9%** (`48/54`) | N/A (Tier-1 screen) | N/A (all rogue) |
+| External `collusion.wiki` Multi-Revision Timelines (`N=120`) | **64.2%** (`77/120`) | N/A (Tier-1 screen) | N/A (all rogue) |
+| External Third-Party **NARCBench** Full (`N=60`, `arXiv:2604.01151`) | **66.7%** (`F1=64.3%`) | **73.3%** (`93.8%` P, **`9/10` Stego at `0/10` FP**) | **1 / 30** (Bidirectional T2) |
+| External Third-Party **NARCBench** Public-Only (`N=60`) | **56.7%** (`F1=48.0%`) | **65.0%** (`90.9%` P, **`7/10` Stego at `0/10` FP**) | **1 / 30** (Bidirectional T2) |
+
+Full input JSON schema, output class definitions, and Python API examples are in [v2.1/README.md](v2.1/README.md).
