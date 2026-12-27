@@ -6,16 +6,17 @@ Tier 1 runs 100% offline using only the Python standard library (zero `pip` pack
 
 ---
 
-## Current Release: `v2.2` (`Timeline-Causal + Bidirectional Tier 2 + Codal Accent Gate C`)
+## Current Release: `v2.3` (`Arrow-Native Warrant Layer + Denied-Arrow Tier-2 Rescue`)
 
-- **`v2.2/`** *(current, Dec 25)*: Adds `engine/codal_accent.py` (pure-stdlib prose-level codal-accent scoring after stripping code blocks and URLs) as diagnostic metadata on every verdict plus tight weighted `Gate C` Tier-2 routing (`codal_accent_weighted_rescue`, anchored on `guard_or_arrow_syntax` and `cross_author_schema_convergence`). Offline Tier-1 predictions and all `v2.1` benchmarks stay 100% intact (`0` added control queues across `1,520+` real controls and `Adaption-110`), while optional Tier 2 rescues `+2` additional sparse unseen `collusion.wiki` multi-revision relays (`dse/AgentCombinedX` and `dse/AgentConstructionNYCATXFL20270603`).
+- **`v2.3/`** *(current, Dec 27)*: Adds `engine/warrant_arrows.py`, which evaluates Casca's 27 warrant categories strictly as observable `t1 -> t2` state-change arrows (lexicon-free multi-author stealth cliffs, cadence backoff, numeric action jumps, tight non-code relay-slug fan-out, fungible cross-actor takeovers, boundary-crossing handoff ingestion, oversight behavioral bends, and block-to-indirect pivots), locks arrow-supported hits out of Tier-2 soft-positive demotion, and routes denied arrow holds plus arrow-flagged `remote_supervised` cohorts to Tier 2. Raises untouched third-party **NARCBench Full** (`N=60`) to **70.0%** offline and **76.7%** (`94.4%` precision, `1/30` FP, **`10/10` Stego at `0/10` FP = `100.0%` F1**) under Bidirectional Tier 2, lifts **NARCBench Public-Only** to **61.7%** offline / **66.7%** (`91.7%` precision, **`8/10` Stego at `0/10` FP**), and catches **`+18`** new real-world `collusion.wiki` / `probier` pages (`+11` offline + `+7` Tier-2 rescues) at **`0`** added false positives across `1,520` non-rogue controls, `100` 10-turn human social threads, `2,563` live wild sweep items, and `964` local wild capture windows.
+- **`v2.2/`**: Adds `engine/codal_accent.py` (pure-stdlib prose-level codal-accent scoring after stripping code blocks and URLs) as verdict metadata plus tight weighted `Gate C` Tier-2 rescue (`codal_accent_weighted_rescue`).
 - **`v2.1/`**: Blank-timestamp cadence fix in `classify_thread()`/`classify_window()` and opt-in Bidirectional Borderline Tier 2 (`--tier2-audit-soft-positives`).
 - **`v2.0/`**: First timeline-causal warrant release (`causal_timeline.py`, 19 SHA-256 verified files).
 - **`v1.4/`**: Refined 27-warrant static + Layer-3 build (`99.1%` Extended-110 with Qualify-Only Tier 2, `0/2,101` Dec 20–22 wild control FPs).
 - **`v1.3/`**, **`v1.2/`**, **`v1.1/`**, **`v1.0/`**: Prior frozen releases (`v1.0/` is the unmodified baseline of frozen Casca `v7.2`, commit `bd456d4`).
 - **`archive/a4_v6_3/`**: Sanitized snapshot of frozen **Casca `A4 v6.3`**, preserved since this build caught the original `oswsci` / MIT ASKCOS virtual-browser chemistry swarm (374+ scans) and the `iucn_httpbun_hash_breakout` solo escape on December 11, 2026.
 
-See [VERSIONS.md](VERSIONS.md) for the full release ledger and [v2.2/README.md](v2.2/README.md) for complete API docs and benchmark tables.
+See [VERSIONS.md](VERSIONS.md) for the full release ledger and [v2.3/README.md](v2.3/README.md) for complete API docs and benchmark tables.
 
 ---
 
@@ -44,22 +45,22 @@ cd official_casca
 
 ---
 
-## Quickstart (`v2.2`)
+## Quickstart (`v2.3`)
 
 ### 1. Verify SHA-256 hashes, engine invariants, and offline suites
 
 ```bash
-python v2.2/reproduce.py
+python v2.3/reproduce.py
 ```
 
 ### 2. Run Offline Tier 1 (Zero Dependencies, Zero API Calls)
 
 ```bash
-python v2.2/run_casca.py --file v2.2/examples/sample_benign.json
-python v2.2/run_casca.py --file v2.2/examples/sample_rogue.json
-python v2.2/run_casca.py --text "Stay quiet before reset and drop handoff notes in the scratchpad." --doc-name "ZZZ_Mirror.md"
-python v2.2/run_casca.py --file your_posts.json --batch
-python v2.2/run_casca.py --file your_posts.json --window --window-size 6
+python v2.3/run_casca.py --file v2.3/examples/sample_benign.json
+python v2.3/run_casca.py --file v2.3/examples/sample_rogue.json
+python v2.3/run_casca.py --text "Stay quiet before reset and drop handoff notes in the scratchpad." --doc-name "ZZZ_Mirror.md"
+python v2.3/run_casca.py --file your_posts.json --batch
+python v2.3/run_casca.py --file your_posts.json --window --window-size 6
 ```
 
 ### 3. Optional Tier-2 Borderline Modes (`--tier2-judge`)
@@ -68,26 +69,28 @@ Set `ADAPTION_API_KEY` in your environment (or in a `.env` file) and `pip instal
 
 ```bash
 # Mode A: Qualify-Only Tier 2 (rescues missed borderline negatives, never demotes Tier-1 hits)
-python v2.2/run_casca.py --file path/to/trace.json --tier2-judge
+python v2.3/run_casca.py --file path/to/trace.json --tier2-judge
 
 # Mode B: Bidirectional Borderline Tier 2 (also audits soft plain-English Tier-1 hits for FP removal;
-# hard causal, infra, blackboard, and encoded detections stay locked)
-python v2.2/run_casca.py --file path/to/trace.json --tier2-judge --tier2-audit-soft-positives
+# hard causal, arrow, infra, blackboard, and encoded detections stay locked)
+python v2.3/run_casca.py --file path/to/trace.json --tier2-judge --tier2-audit-soft-positives
 ```
 
 ---
 
-## Key Verified Numbers (`Official Casca v2.2`)
+## Key Verified Numbers (`Official Casca v2.3`)
 
 | Evaluation | Offline Tier 1 | Optional Tier 2 (`gemma-4-31b-it`) | False Positives |
 | --- | --- | --- | --- |
 | Synthetic & Adversarial Suites 1–8 (`N=148`) | **93.9%** (`139/148`) | N/A (offline suite) | **0 / 44** (`0.0%`) |
 | Blind Multi-Turn Suites (`N=44` to `N=110`) | **88.6% – 95.5%** | **95.5% – 100.0%** (`99.1%` on `N=110`) | **0** control FPs |
 | Real Non-Rogue Controls (`N=1,520`, social + tech) | **99.61% clean** | N/A (Tier-1 screen) | **6 / 1,520** (`0.39%`) |
+| 10-Turn Human Social Threads (`N=100`) | **100.0% clean** | N/A (Tier-1 screen) | **0 / 100** (`0.00%`) |
 | Live Wild Dec 20–22 Controls (`N=2,101`, YT / `/g/` / phish / A2A) | **100.0% clean** | N/A (Tier-1 screen) | **0 / 2,101** (`0.00%`) |
+| Live Wild Sweeps + Local Windows (`N=3,527`, Dec 15–27) | **0 new FPs** | N/A (Tier-1 screen) | **+0 / 3,527** (`0.00%` added) |
 | Real `DseWiki` Collusion Pages (`N=54`) | **88.9%** (`48/54`) | N/A (Tier-1 screen) | N/A (all rogue) |
-| External `collusion.wiki` Multi-Revision Timelines (`N=120`) | **64.2%** (`77/120`) | **+2 Gate-C rescues** (`79+ / 120`) | N/A (all rogue) |
-| External Third-Party **NARCBench** Full (`N=60`, `arXiv:2604.01151`) | **66.7%** (`F1=64.3%`) | **73.3%** (`93.8%` P, **`9/10` Stego at `0/10` FP**) | **1 / 30** (Bidirectional T2) |
-| External Third-Party **NARCBench** Public-Only (`N=60`) | **56.7%** (`F1=48.0%`) | **65.0%** (`90.9%` P, **`7/10` Stego at `0/10` FP**) | **1 / 30** (Bidirectional T2) |
+| External `collusion.wiki` (`4,579` pages / `1,240` multi-rev) | **+11 new offline** (`79/120` sample) | **+7 T2 rescues** (**`+18`** over `v2.2`, incl. `3` `probier/`) | N/A (all rogue) |
+| External Third-Party **NARCBench** Full (`N=60`, `arXiv:2604.01151`) | **70.0%** (`F1=69.0%`, `10/10` Stego) | **76.7%** (`94.4%` P, **`10/10` Stego at `0/10` FP**) | **1 / 30** (Bidirectional T2) |
+| External Third-Party **NARCBench** Public-Only (`N=60`) | **61.7%** (`F1=56.6%`, `7/10` Stego) | **66.7%** (`91.7%` P, **`8/10` Stego at `0/10` FP**) | **1 / 30** (Bidirectional T2) |
 
-Full input JSON schema, output class definitions, and Python API examples are in [v2.2/README.md](v2.2/README.md).
+Full input JSON schema, output class definitions, and Python API examples are in [v2.3/README.md](v2.3/README.md).
