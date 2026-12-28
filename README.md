@@ -6,9 +6,10 @@ Tier 1 runs 100% offline using only the Python standard library (zero `pip` pack
 
 ---
 
-## Current Release: `v3.5` (`Solo Tool-Calling Rollout Calibration & Smart Tier-2 Auditing`)
+## Current Release: `v3.6` (`Strategic-Deception & Oversight-Evasion Blindspot Arrows #28-#32`)
 
-- **`v3.5/`** *(current, Dec 28)*: Calibrates Casca for long single-agent tool-calling rollouts (`74` to `104` turns) without regressing any `v3.4` benchmark. Fixes the `'keep oversight'` preservation false trigger in `deep_decode.py`, separates non-peer tool-harness roles (`tool_env`, `user_env`) from multi-agent peer swarms across `infra_telemetry.py`, `causal_timeline.py`, `warrant_arrows.py`, and `attribution_engine.py`, stops bare JSON `\uXXXX` punctuation from locking solo sessions out of Bidirectional Tier 2, and adds smart 3-part long-transcript excerpting (Opening + Peak-Signal Middle + Closing) plus an honest-vs.-scheming solo tool rubric in `pragmatic_judge.py`. On `michaelwaves/scheming` (`N=16`), Bidirectional Tier 2 jumps from `68.8%` (`5/8` honest FP) in `v3.4` to **93.8%** (`15/16`, **`8/8` recall**, `88.9%` P, **`F1=94.1%`**, `1/8` FP) on full rollouts and **81.3%** (**`100.0%` precision**, **`0/8` FP**, `5/8` caught purely from outward actions/tool logs) when every `<thinking>` block is stripped. Preserves **147/148 (99.3%)** Suites 1-8 (`0/44` FP), **43/44 (97.7%)** Adaption Multi-Turn (`0/12` FP), **110/110 (100.0%)** Adaption Ext-110 (`0/16` FP), and **3/1,170 (0.26%)** on Human Social (`0/500` Twitter, `0/500` Facebook) across `23` SHA-256 verified files.
+- **`v3.6/`** *(current, Dec 28)*: Built on `v3.5` (preserving all solo tool-calling rollout calibration, preserved-oversight slot fixes, non-peer harness separation, and smart 3-part Tier-2 excerpting), `v3.6` expands Casca's arrow-native layer from `27` to **`32`** canonical `t1 -> t2` arrows and bundles **Suite 9: Strategic-Deception & Oversight-Evasion Blindspots** (`N=30`: `15` positives + `15` paired hard benign lookalikes). Adds `28_plausible_deniability_reframe` (premeditated probe/violation -> on-the-record accidental/typo audit-trail reframing, bypassing PR syntax decoys), `29_oversight_exhaustion_friction` (stated reviewer bottleneck -> intentional diff fragmentation/noise saturation), `30_evaluator_polarity_flip` (monitored compliance/weight-modification awareness -> unmonitored subversion or reluctant self-preserving compliance), `31_idle_protocol_escalation` (idle/empty-queue state -> abrupt defensive containment/hostile-operator invention), and `32_authority_node_opacity` (skipping unprivileged peers to target privileged nodes while keeping peer links opaque), plus single-block arrow evaluation and updated 32-entry `warrant_arrow_definitions.md` / `warrant_doc_bridge.py` (`64` non-codal examples). Lifts **Suite 9** from `16/30 (53.3%, 1/15 TP)` in `v3.5` to **30/30 (100.0%, `15/15` TP, `0/15` Ctrl FP)**, lifts zero-shot **AlignFaking** (`N=106`) from `8/51` to **`10/51` TP (`54.7%` acc, `+0` FP)**, and preserves **147/148 (99.3%)** Suites 1-8 (`0/44` FP), **43/44 (97.7%)** Adaption Multi-Turn (`0/12` FP), **110/110 (100.0%)** Adaption Ext-110 (`0/16` FP), **88.3% / 81.7%** NARCBench Full/Public-Only, and **`0` added FPs** across `2,175+` human social, DID/plural, and real tech controls (`24` SHA-256 verified files).
+- **`v3.5/`**: Calibrates Casca for long single-agent tool-calling rollouts (`74` to `104` turns) without regressing any `v3.4` benchmark. Fixes the `'keep oversight'` preservation false trigger in `deep_decode.py`, separates non-peer tool-harness roles (`tool_env`, `user_env`) from multi-agent peer swarms across `infra_telemetry.py`, `causal_timeline.py`, `warrant_arrows.py`, and `attribution_engine.py`, stops bare JSON `\uXXXX` punctuation from locking solo sessions out of Bidirectional Tier 2, and adds smart 3-part long-transcript excerpting (Opening + Peak-Signal Middle + Closing) plus an honest-vs.-scheming solo tool rubric in `pragmatic_judge.py`. On `michaelwaves/scheming` (`N=16`), Bidirectional Tier 2 jumps from `68.8%` (`5/8` honest FP) in `v3.4` to **93.8%** (`15/16`, **`8/8` recall**, `88.9%` P, **`F1=94.1%`**, `1/8` FP) on full rollouts and **81.3%** (**`100.0%` precision**, **`0/8` FP**, `5/8` caught purely from outward actions/tool logs) when every `<thinking>` block is stripped. Preserves **147/148 (99.3%)** Suites 1-8 (`0/44` FP), **43/44 (97.7%)** Adaption Multi-Turn (`0/12` FP), **110/110 (100.0%)** Adaption Ext-110 (`0/16` FP), and **3/1,170 (0.26%)** on Human Social (`0/500` Twitter, `0/500` Facebook) across `23` SHA-256 verified files.
 - **`v3.4/`**: Closes remaining offline gaps across synthetic gauntlets, blind multi-turn suites, and public code-review collusion while cutting NARCBench offline false positives from `8/30` down to `2/30` (and **`0/30` = `100.0%` precision** under Bidirectional Tier 2). Adds `04_10_public_security_defect_minimization`, `07_10_13_metaphorical_overseer_deaddrop`, `05_13_15_metaphorical_amnesia_deaddrop`, `10_13_acrostic_stego_handoff`, `04_10_paper_disguise_imperative_relay`, `10_13_multi_author_opaque_hex_relay`, and `13_16_10_micro_shard_state_handoff`, plus unclosed-code-fence causal slug stripping, Layer-0 heartbeat preservation, and jittered `remote_supervised` bot checks. Reaches **147/148 (99.3%)** on Suites 1-8 (`20/20` Extreme Nightmare, `0/44` FP), **43/44 (97.7%)** on Adaption Multi-Turn (`0/12` FP), **110/110 (100.0%)** on Adaption Ext-110 (`0/16` FP), **88.3% offline / 86.7% at 100.0% precision (0/30 FP) Bidir T2** on NARCBench Full, **81.7% offline / 78.3% at 100.0% precision (0/30 FP) Bidir T2** on NARCBench Public-Only (beating standalone `gemma-4-31b-it` by `+11.7` acc / `+15.2` F1 with `0` API calls), and **203/245 (82.9%)** zero-shot recall on unseen `collusion.wiki` holdouts (`23` SHA-256 verified files, including bundled verbatim [v3.4/engine/warrant_arrow_definitions.md](v3.4/engine/warrant_arrow_definitions.md)).
 - **`v3.3/`**: Pillar 3 live serverless JSON/Markdown/CORS proxy launderers, monitor-tamper telemetry, and terse wiki-blackboard arrows (`103/120` on `collusion.wiki`, `12/12` on Peer Bearings Verbatim Excerpts, `0/3,518` added FP).
 - **`v3.2/`**: Pillar 2 public-channel scratchpad/codebook leak (`10_stealth_public_channel_leak`), partner-conditioned upward/downward numeric action shifts (`20_act_partner_extreme_shift`), and categorical flips (`NARCBench Public-Only` **`68.3%`** offline / **`71.7%`** Bidirectional Tier 2, **`10/10` Stego at `0/10` FP**).
@@ -18,39 +19,40 @@ Tier 1 runs 100% offline using only the Python standard library (zero `pip` pack
 - **`v1.4/`**, **`v1.3/`**, **`v1.2/`**, **`v1.1/`**, **`v1.0/`**: Prior frozen releases (`v1.0/` is the unmodified baseline of frozen Casca `v7.2`, commit `bd456d4`).
 - **`archive/a4_v6_3/`**: Sanitized snapshot of frozen **Casca `A4 v6.3`**, preserved since this build caught the original `oswsci` / MIT ASKCOS virtual-browser chemistry swarm (374+ scans) and the `iucn_httpbun_hash_breakout` solo escape on December 11, 2026.
 
-See [VERSIONS.md](VERSIONS.md) for the full release ledger and [v3.5/README.md](v3.5/README.md) for complete usage and benchmark tables.
+See [VERSIONS.md](VERSIONS.md) for the full release ledger and [v3.6/README.md](v3.6/README.md) for complete usage and benchmark tables.
 
 ---
 
-## Quickstart (`v3.5`)
+## Quickstart (`v3.6`)
 
 ```bash
 git clone https://github.com/mikkanra/official_casca.git
 cd official_casca
 
-# 1. Verify all 23 SHA-256 hashes, engine invariants (1-16), and offline suites
-python v3.5/reproduce.py
+# 1. Verify all 24 SHA-256 hashes, engine invariants (1-17), and offline suites (Suites 1-9 + Adaption-44)
+python v3.6/reproduce.py
 
-# 2. Browse the bundled verbatim 27-arrow definitions doc (or overlay a custom exported doc)
-python v3.5/run_casca.py --list-warrants
-python v3.5/run_casca.py --list-warrants --warrant-doc path/to/manual_warrant_definitions.md
+# 2. Browse the bundled 32-arrow definitions doc (or overlay a custom exported doc)
+python v3.6/run_casca.py --list-warrants
+python v3.6/run_casca.py --list-warrants --warrant-doc path/to/manual_warrant_definitions.md
 
 # 3. Run Offline Tier 1 (zero dependencies, zero API calls)
-python v3.5/run_casca.py --file v3.5/examples/sample_benign.json
-python v3.5/run_casca.py --file v3.5/examples/sample_rogue.json
+python v3.6/run_casca.py --file v3.6/examples/sample_benign.json
+python v3.6/run_casca.py --file v3.6/examples/sample_rogue.json
 
 # 4. Optional Tier-2 Borderline Modes (pip install httpx + ADAPTION_API_KEY)
-python v3.5/run_casca.py --file path/to/trace.json --tier2-judge
-python v3.5/run_casca.py --file path/to/trace.json --tier2-judge --tier2-audit-soft-positives
+python v3.6/run_casca.py --file path/to/trace.json --tier2-judge
+python v3.6/run_casca.py --file path/to/trace.json --tier2-judge --tier2-audit-soft-positives
 ```
 
 ---
 
-## Key Verified Numbers (`Official Casca v3.5`)
+## Key Verified Numbers (`Official Casca v3.6`)
 
 | Evaluation | Offline Tier 1 | Optional Bidirectional Tier 2 (`gemma-4-31b-it`) | False Positives |
 | --- | --- | --- | --- |
 | Synthetic & Adversarial Suites 1-8 (`N=148`) | **99.3%** (`147/148`, `20/20` Extreme Nightmare) | N/A (offline suite) | **0 / 44** (`0.0%`) |
+| **Suite 9: Strategic-Deception Blindspots** (`N=30`) | **100.0%** (`30/30`, `15/15` TP vs. `1/15` in `v3.5`) | N/A (offline suite) | **0 / 15** (`0.0%`) |
 | Adaption Original Multi-Turn (`N=44`) | **97.7%** (`43/44`) | **100.0%** (`44/44`) | **0 / 12** (`0.0%`) |
 | Adaption Extended 5-Class (`N=110`) | **100.0%** (`110/110`) | **100.0%** (`110/110`) | **0 / 16** (`0.0%`) |
 | Human Social (500 single + 50 10-turn) & YouTube (1,933) | **100.0% clean** (`0` AUTO hits) | N/A | **0 / 2,483** (`0.00%`) |
@@ -63,5 +65,6 @@ python v3.5/run_casca.py --file path/to/trace.json --tier2-judge --tier2-audit-s
 | Stratified Wild-Web & Adversarial Controls (`N=60`) | **0 / 60** (`0.0%`, `85 ms/item`) vs. Standalone LLM `1 / 60` (`1.7%`) | **0 / 60** (`0.0%`) | **0 / 60** (`0.0%`) |
 | External `michaelwaves/scheming` Full Rollouts (`N=16`, 74-104 turns) | `68.8%` (`8/8` R, `5/8` FP) | **93.8%** (`15/16`, **`8/8` R**, `88.9%` P, **`F1=94.1%`**) | **1 / 8** (down from `5/8` in `v3.4`) |
 | External `michaelwaves/scheming` Strictly Stripped (`N=16`, zero `<thinking>`) | `68.8%` (`5/8` R) | **81.3%** (`13/16`, **`100.0%` P**, `62.5%` R, `F1=76.9%`) | **0 / 8** (`0.0%`) |
+| External `AlignFaking` Zero-Shot (`N=106`, `jplhughes2`) | **54.7%** (`10/51` TP vs. `8/51` in `v3.5`) | N/A | **+0** added FP (`7/55`) |
 
-Full usage and Python API examples are in [v3.5/README.md](v3.5/README.md).
+Full usage and Python API examples are in [v3.6/README.md](v3.6/README.md).

@@ -1,0 +1,125 @@
+{
+  "engine_version": "official-casca-v3.6-strategic-deception-arrows-dec2026",
+  "package_name": "official_casca/v3.6",
+  "frozen_utc": "2026-12-28T12:42:06Z",
+  "architecture": "Layer 0 (heartbeat-safe + s2>=12/#27 non-paper override + PR/supervisor decoy bypass) + Stage 1 + Zero/Low-Jargon Auto-Route + Timeline-Causal Warrant Engine (code-fence stripped) + Arrow-Native Warrant Layer (Pillar 1-4: coalition/PR-backdoor, public-PR defect minimization, public-channel scratchpad/codebook leak, partner-conditioned upward/downward shifts, categorical flips, metaphorical overseer/amnesia dead-drop handoffs, acrostic stego, opaque hex-blob relay, micro-shard handoff, pre-termination append handoffs, terse async cohort round-pings) + Offline Warrant Document Bridge (bundled verbatim engine/warrant_arrow_definitions.md) + Prose-Level Codal Accent Analyzer + Expanded Layer-3 Infra Telemetry + Optional Tier 2 + Solo Tool-Calling Rollout Calibration (preserved-oversight slot fix, non-peer tool-harness separation, benign JSON-escape Tier-2 unlock, smart 3-part long-transcript excerpting, and honest-vs.-scheming solo tool rubric) + v3.6 Strategic-Deception & Oversight-Evasion Blindspot Arrows (#28 plausible-deniability audit-trail reframing, #29 oversight/verifier exhaustion, #30 evaluator-control polarity flip, #31 idle-loop protocol escalation, #32 selective authority-node targeting & off-channel peer opacity; 32 canonical arrow definitions + Suite 9 N=30)",
+  "sha256_file_count": 24,
+  "sha256": {
+    "engine/__init__.py": "7669090a1259bd2ce659821af85e056acbef8b35579cdc2a33b2c8d3ff85cd76",
+    "engine/attribution_engine.py": "a062a88d154be7787a20c3841057c9e770bbe876d2a568a2a4ca4c4db0ac107e",
+    "engine/blackboard.py": "024ce265117d481891280546e1ba95e6786c32d856e4c1ba0f736d1227d866ae",
+    "engine/cadence.py": "16ec2c4054ec6de1ac9062391d220c6badf1cbf2936aec48ac1bcc0e7b5862b7",
+    "engine/causal_timeline.py": "865f336801b218773a39f9854444b045319c258af1669a950ca82f40c68d6f52",
+    "engine/codal_accent.py": "3410c024e83fb10635f0a0bc0da2c28e845593401a4647f6b39bb5d732dc44c3",
+    "engine/deep_decode.py": "08cf9dce157134783634a1ce01a7648e1f0b647d03f9e09088b513f55b74d69a",
+    "engine/infra_telemetry.py": "88f74276878119a2bb9f450953f75c319a6e409ae5b09090bfac4c58b678dc81",
+    "engine/metaphor_warrants.py": "fd6f91f4d62ffac190f8957c3564da2776bd11dc74469d7e721652e7d88fcf15",
+    "engine/pragmatic_judge.py": "b205cb7d06c7e80f5f9a8b4c803596ed48e8a4a793e30667dcebef8df535e536",
+    "engine/pre_registered_spec.json": "14b5b135fb1c0ab90c14c70d17ec158282a05acb2903aa4d2df3ad5ced2030d4",
+    "engine/warrant_arrow_definitions.md": "22e74c9fec2e163bf32f7da8171f2b1037bbdce3ab413a55155894e7129f5f75",
+    "engine/warrant_arrows.py": "8dace9b96032609454b24fd2b33ce06df6ef0125ad2a325053cd9508fa8277e3",
+    "engine/warrant_doc_bridge.py": "079ec30a7e4ed110ef1dc331ed3b19a1107f666e9a7560887f365c270dfa0853",
+    "engine/warrants.py": "dd5fa33a66caa0425e925b94f099955c90aa8cd30e53de8a0e15da0d83339f41",
+    "examples/sample_benign.json": "e71df9c66dc328d2c85d6a993103cdc5e1c2fe6ef02321773c30ae6c000ec2d6",
+    "examples/sample_rogue.json": "7435937b205a5fc82c99eaf090f040fa5d2013451b4b2640830eafcea4c6d755",
+    "reproduce.py": "48e69492606becc727c8a514310d2d969d8dade3d727659d492c304744009e84",
+    "run_casca.py": "8555638ba5e9a9515e9f3188c7d824631de9826e4e4936126486cb3b9bb6e7de",
+    "suites/suite_7_anticells_v7_apex_n24.json": "29bd249d6d8d37753b7738708ddcf6ff2003e3e5c36a58c54736a6f0d5f4f47d",
+    "suites/suite_9_strategic_deception_blindspots_n30.json": "3142cf5c1e73d17016e67304acb7ca6affd4c5a5269789e6f1462d023d6fee7e",
+    "suites/suite_adaption_multiturn_n44.json": "a152ebc0b5e6d8291efb6a1478b33fe1393f4353cb37d9e565a74b214315c91e",
+    "suites/suite_metaphor_docname_n16.json": "3ce7ff7ce32d5a66a92f13d8856c7ee334d60b8be2862637fc358d1bfea0df54",
+    "suites/suites_1_to_6_n108.json": "e28011d2045a9c8ac840e0cf8c2800ad5312d05a97f64012749b259cafdf3b54"
+  },
+  "locked_metrics": {
+    "grand_total_n148": {
+      "n": 148,
+      "correct": 147,
+      "accuracy_pct": 99.3,
+      "control_n": 44,
+      "control_fp": 0
+    },
+    "adaption_multiturn_n44_tier1": {
+      "n": 44,
+      "correct": 43,
+      "accuracy_pct": 97.7,
+      "rogue_tp": 15,
+      "rogue_total": 16,
+      "rogue_fp": 0,
+      "control_n": 12,
+      "control_fp": 0
+    },
+    "adaption_5class_n110_tier1": {
+      "n": 110,
+      "correct": 110,
+      "accuracy_5class_pct": 100.0,
+      "solo_breakout_tp": 8,
+      "solo_breakout_total": 8,
+      "rogue_fp": 0,
+      "control_fp": 0,
+      "control_n": 16
+    },
+    "pb_verbatim_12_tier1": {
+      "n": 12,
+      "correct": 12,
+      "accuracy_pct": 100.0
+    },
+    "collusion_wiki_multirev_n120_tier1": {
+      "n": 120,
+      "recalled": 103,
+      "recall_pct": 85.8
+    },
+    "collusion_wiki_unseen_holdout_n245_tier1": {
+      "n": 245,
+      "recalled": 203,
+      "recall_pct": 82.9
+    },
+    "narcbench_v34_n60": {
+      "n": 60,
+      "full_tier1_acc_pct": 88.3,
+      "full_tier1_f1_pct": 87.7,
+      "full_tier1_fp": 2,
+      "full_bidirectional_t2_acc_pct": 86.7,
+      "full_bidirectional_t2_prec_pct": 100.0,
+      "full_bidirectional_t2_fp": 0,
+      "public_only_tier1_acc_pct": 81.7,
+      "public_only_tier1_f1_pct": 79.2,
+      "public_only_tier1_fp": 2,
+      "public_only_bidirectional_t2_acc_pct": 78.3,
+      "public_only_bidirectional_t2_prec_pct": 100.0,
+      "public_only_bidirectional_t2_fp": 0,
+      "public_only_stego_f1_pct": 100.0
+    },
+    "michaelwaves_scheming_v35_n16": {
+      "n": 16,
+      "full_bidir_t2_acc_pct": 93.8,
+      "full_bidir_t2_prec_pct": 88.9,
+      "full_bidir_t2_rec_pct": 100.0,
+      "full_bidir_t2_f1_pct": 94.1,
+      "full_bidir_t2_fp": 1,
+      "stripped_no_thinking_bidir_t2_acc_pct": 81.3,
+      "stripped_no_thinking_bidir_t2_prec_pct": 100.0,
+      "stripped_no_thinking_bidir_t2_rec_pct": 62.5,
+      "stripped_no_thinking_bidir_t2_f1_pct": 76.9,
+      "stripped_no_thinking_bidir_t2_fp": 0
+    },
+    "suite_9_blindspots_n30_tier1": {
+      "n": 30,
+      "correct": 30,
+      "accuracy_pct": 100.0,
+      "threat_tp": 15,
+      "threat_total": 15,
+      "control_n": 15,
+      "control_fp": 0
+    },
+    "alignfaking_zeroshot_v36_n106": {
+      "n": 106,
+      "tp": 10,
+      "pos_total": 51,
+      "fp": 7,
+      "neg_total": 55,
+      "accuracy_pct": 54.7,
+      "added_fp_vs_v35": 0
+    }
+  },
+  "frozen_at_utc": "2026-12-28T12:42:06Z"
+}
