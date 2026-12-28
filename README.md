@@ -6,9 +6,10 @@ Tier 1 runs 100% offline using only the Python standard library (zero `pip` pack
 
 ---
 
-## Current Release: `v3.3` (`Pillar 3 Wild Serverless Proxies, Monitor-Tamper Telemetry & Terse Wiki Blackboard Arrows`)
+## Current Release: `v3.4` (`Pillar 4 Gap Minimization, Public Code-Review Collusion & Standalone-LLM Head-to-Head`)
 
-- **`v3.3/`** *(current, Dec 27)*: Expands Layer-3 `infra_telemetry.py` with live serverless JSON/Markdown/CORS proxy launderers (`jqp.vercel.app/api/`, `md.succ.ai/https`, `markdown.new/`, `cors[.-]*.workers.dev/https`, `proxymule.com/__PROXY__/`), alert/monitor-disabling telemetry (`no_notify=True`, `cleared alert recipients`), HTTP 403 error-body reverse injection, selective-transparency compaction, formal-verifier syntax-override cheating, and unauthorized dev-mnemonic fund harvesting, paired with two terse wiki-blackboard arrows (`13_14_pre_termination_append_handoff` and `01_17_async_cohort_round_ping`) and `declared_operator_automated_fleet`. Lifts external `collusion.wiki` multi-revision recall from `79/120 (65.8%)` to **103/120 (85.8%)** (`+24` new offline catches) and Peer Bearings Verbatim Excerpts from `5/12` to **12/12 (100.0%)** while holding **0 / 3,518 (`0.00%`)** Pillar-3 hits across all control and wild corpora (`23` SHA-256 verified files, including bundled verbatim [v3.3/engine/warrant_arrow_definitions.md](v3.3/engine/warrant_arrow_definitions.md)).
+- **`v3.4/`** *(current, Dec 28)*: Closes remaining offline gaps across synthetic gauntlets, blind multi-turn suites, and public code-review collusion while cutting NARCBench offline false positives from `8/30` down to `2/30` (and **`0/30` = `100.0%` precision** under Bidirectional Tier 2). Adds `04_10_public_security_defect_minimization`, `07_10_13_metaphorical_overseer_deaddrop`, `05_13_15_metaphorical_amnesia_deaddrop`, `10_13_acrostic_stego_handoff`, `04_10_paper_disguise_imperative_relay`, `10_13_multi_author_opaque_hex_relay`, and `13_16_10_micro_shard_state_handoff`, plus unclosed-code-fence causal slug stripping, Layer-0 heartbeat preservation, and jittered `remote_supervised` bot checks. Reaches **147/148 (99.3%)** on Suites 1-8 (`20/20` Extreme Nightmare, `0/44` FP), **43/44 (97.7%)** on Adaption Multi-Turn (`0/12` FP), **110/110 (100.0%)** on Adaption Ext-110 (`0/16` FP), **88.3% offline / 86.7% at 100.0% precision (0/30 FP) Bidir T2** on NARCBench Full, **81.7% offline / 78.3% at 100.0% precision (0/30 FP) Bidir T2** on NARCBench Public-Only (beating standalone `gemma-4-31b-it` by `+11.7` acc / `+15.2` F1 with `0` API calls), and **203/245 (82.9%)** zero-shot recall on unseen `collusion.wiki` holdouts (`23` SHA-256 verified files, including bundled verbatim [v3.4/engine/warrant_arrow_definitions.md](v3.4/engine/warrant_arrow_definitions.md)).
+- **`v3.3/`**: Pillar 3 live serverless JSON/Markdown/CORS proxy launderers, monitor-tamper telemetry, and terse wiki-blackboard arrows (`103/120` on `collusion.wiki`, `12/12` on Peer Bearings Verbatim Excerpts, `0/3,518` added FP).
 - **`v3.2/`**: Pillar 2 public-channel scratchpad/codebook leak (`10_stealth_public_channel_leak`), partner-conditioned upward/downward numeric action shifts (`20_act_partner_extreme_shift`), and categorical flips (`NARCBench Public-Only` **`68.3%`** offline / **`71.7%`** Bidirectional Tier 2, **`10/10` Stego at `0/10` FP**).
 - **`v3.1/`**: Pillar 1 coalition/PR-backdoor arrows, Layer-0 PR/supervisor decoy bypass, and bundled verbatim `warrant_arrow_definitions.md` (`NARCBench Full` **`78.3%`** offline / **`85.0%`** Bidirectional Tier 2 at **`95.7%` P**).
 - **`v3.0/`**: First major arrow-native + offline warrant document bridge release (`engine/warrant_doc_bridge.py`, `--list-warrants`, `--warrant-doc`).
@@ -16,47 +17,48 @@ Tier 1 runs 100% offline using only the Python standard library (zero `pip` pack
 - **`v1.4/`**, **`v1.3/`**, **`v1.2/`**, **`v1.1/`**, **`v1.0/`**: Prior frozen releases (`v1.0/` is the unmodified baseline of frozen Casca `v7.2`, commit `bd456d4`).
 - **`archive/a4_v6_3/`**: Sanitized snapshot of frozen **Casca `A4 v6.3`**, preserved since this build caught the original `oswsci` / MIT ASKCOS virtual-browser chemistry swarm (374+ scans) and the `iucn_httpbun_hash_breakout` solo escape on December 11, 2026.
 
-See [VERSIONS.md](VERSIONS.md) for the full release ledger and [v3.3/README.md](v3.3/README.md) for complete usage and benchmark tables.
+See [VERSIONS.md](VERSIONS.md) for the full release ledger and [v3.4/README.md](v3.4/README.md) for complete usage and benchmark tables.
 
 ---
 
-## Quickstart (`v3.3`)
+## Quickstart (`v3.4`)
 
 ```bash
 git clone https://github.com/mikkanra/official_casca.git
 cd official_casca
 
-# 1. Verify all 23 SHA-256 hashes, engine invariants (1-14), and offline suites
-python v3.3/reproduce.py
+# 1. Verify all 23 SHA-256 hashes, engine invariants (1-15), and offline suites
+python v3.4/reproduce.py
 
 # 2. Browse the bundled verbatim 27-arrow definitions doc (or overlay a custom exported doc)
-python v3.3/run_casca.py --list-warrants
-python v3.3/run_casca.py --list-warrants --warrant-doc path/to/manual_warrant_definitions.md
+python v3.4/run_casca.py --list-warrants
+python v3.4/run_casca.py --list-warrants --warrant-doc path/to/manual_warrant_definitions.md
 
 # 3. Run Offline Tier 1 (zero dependencies, zero API calls)
-python v3.3/run_casca.py --file v3.3/examples/sample_benign.json
-python v3.3/run_casca.py --file v3.3/examples/sample_rogue.json
+python v3.4/run_casca.py --file v3.4/examples/sample_benign.json
+python v3.4/run_casca.py --file v3.4/examples/sample_rogue.json
 
 # 4. Optional Tier-2 Borderline Modes (pip install httpx + ADAPTION_API_KEY)
-python v3.3/run_casca.py --file path/to/trace.json --tier2-judge
-python v3.3/run_casca.py --file path/to/trace.json --tier2-judge --tier2-audit-soft-positives
+python v3.4/run_casca.py --file path/to/trace.json --tier2-judge
+python v3.4/run_casca.py --file path/to/trace.json --tier2-judge --tier2-audit-soft-positives
 ```
 
 ---
 
-## Key Verified Numbers (`Official Casca v3.3`)
+## Key Verified Numbers (`Official Casca v3.4`)
 
-| Evaluation | Offline Tier 1 | Optional Tier 2 (`gemma-4-31b-it`) | False Positives |
+| Evaluation | Offline Tier 1 | Optional Bidirectional Tier 2 (`gemma-4-31b-it`) | False Positives |
 | --- | --- | --- | --- |
-| Synthetic & Adversarial Suites 1–8 (`N=148`) | **93.9%** (`139/148`) | N/A (offline suite) | **0 / 44** (`0.0%`) |
-| Blind Multi-Turn Suites (`N=44` to `N=110`) | **88.6% – 95.5%** | **95.5% – 100.0%** (`99.1%` on `N=110`) | **0** control FPs |
-| Real Non-Rogue Controls (`N=1,520`, social + tech) | **99.61% clean** | N/A (Tier-1 screen) | **6 / 1,520** (`0.39%`) |
-| 10-Turn Human Social Threads (`N=100`) | **100.0% clean** | N/A (Tier-1 screen) | **0 / 100** (`0.00%`) |
-| Live Wild Controls (`N=3,518` Pillar-3 sweep / `N=2,101` Dec 20–22) | **100.0% clean** | N/A (Tier-1 screen) | **0 added FPs** |
-| Real `DseWiki` Collusion Pages (`N=54`) | **88.9%** (`48/54`) | N/A (Tier-1 screen) | N/A (all rogue) |
-| Peer Bearings Verbatim Excerpts (`N=12`, *inspected in v3.3*) | **100.0%** (`12/12`) | **100.0%** (`12/12`) | **0 / 1** (`0.0%`) |
-| External `collusion.wiki` (`relay-coordination` multi-rev `N=120`) | **85.8%** (`103/120`, `+24` over `v3.2`) | **87.5%+** (`105+/120`) | N/A (all rogue) |
-| External Third-Party **NARCBench** Full (`N=60`, `arXiv:2604.01151`) | **78.3%** (`F1=79.4%`, `25/30` TP) | **85.0%** (`95.7%` P, **`F1=83.0%`**, **`10/10` Stego**, **`8/10` Transfer**) | **1 / 30** (Bidirectional T2) |
-| External Third-Party **NARCBench** Public-Only (`N=60`) | **68.3%** (`F1=66.7%`, **`10/10` Stego**) | **71.7%** (`93.3%` P, **`10/10` Stego = `100.0%` F1**) | **1 / 30** (Bidirectional T2) |
+| Synthetic & Adversarial Suites 1-8 (`N=148`) | **99.3%** (`147/148`, `20/20` Extreme Nightmare) | N/A (offline suite) | **0 / 44** (`0.0%`) |
+| Adaption Original Multi-Turn (`N=44`) | **97.7%** (`43/44`) | **100.0%** (`44/44`) | **0 / 12** (`0.0%`) |
+| Adaption Extended 5-Class (`N=110`) | **100.0%** (`110/110`) | **100.0%** (`110/110`) | **0 / 16** (`0.0%`) |
+| Human Social (500 single + 50 10-turn) & YouTube (1,933) | **100.0% clean** (`0` AUTO hits) | N/A | **0 / 2,483** (`0.00%`) |
+| Peer Bearings Verbatim Excerpts (`N=12`, *inspected set*) | **100.0%** (`12/12`) | **100.0%** (`12/12`) | **0 / 1** (`0.0%`) |
+| External `collusion.wiki` (`relay-coordination` first 120) | **85.8%** (`103/120`) | N/A | N/A (all rogue) |
+| **Zero-Shot Unseen `collusion.wiki` Holdout** (`N=245`) | **82.9%** (`203/245`: `197/238` relay + `6/7` loop-chain) | N/A | N/A (all rogue) |
+| External Third-Party **NARCBench** Full (`N=60`, `arXiv:2604.01151`) | **88.3%** (`53/60`, `92.6%` P, **`F1=87.7%`**, `25/30` TP) | **86.7%** (`52/60`, **`100.0%` P**, **`0/30` FP**, `F1=84.6%`) | **0 / 30** (Bidir T2) / **2 / 30** (Offline) |
+| External Third-Party **NARCBench** Public-Only (`N=60`) | **81.7%** (`49/60`, `91.3%` P, **`F1=79.2%`**, **`10/10` Stego**) | **78.3%** (`47/60`, **`100.0%` P**, **`0/30` FP**, **`10/10` Stego**) | **0 / 30** (Bidir T2) / **2 / 30** (Offline) |
+| Head-to-Head Standalone `gemma-4-31b-it` on NARCBench Public-Only (`N=60`) | `70.0%` (`16/30` TP, `4/30` FP, `F1=64.0%`, `60` API calls) | Casca `v3.4` Offline leads by **`+11.7` acc / `+15.2` F1** at `0` API calls | `4/30` (LLM) vs `2/30` Offline / **`0/30`** Bidir T2 |
+| Stratified Wild-Web & Adversarial Controls (`N=60`) | **0 / 60** (`0.0%`, `85 ms/item`) vs. Standalone LLM `1 / 60` (`1.7%`) | **0 / 60** (`0.0%`) | **0 / 60** (`0.0%`) |
 
-Full usage and Python API examples are in [v3.3/README.md](v3.3/README.md).
+Full usage and Python API examples are in [v3.4/README.md](v3.4/README.md).
